@@ -1,0 +1,996 @@
+CEPLA-00987B: THE LAST CLEAN STAR
+Complete Book-Style Update + Campaign Memory Addendum
+Updated through: Shadow Dock 9 / Mara Ell Recorder Verification / Temporary Asylum Shield
+Format: Prose-first story source with strict canon notes, dialogue, inventory, faction updates, and continuation state.
+
+====================================================================
+AUTHOR / ENGINE NOTE
+====================================================================
+
+This file continues the CEPLA campaign from the earlier book-style source and campaign memory log. It is designed to be uploaded as a Project Source or pasted into a future chat to continue the story with strong continuity.
+
+Current campaign identity:
+- World ID: CEPLA-00987B-LASTCLEANSTAR
+- Genre: Future Infection + Mythic Fantasy layer; military sci-fi survival horror; post-Fall interstellar politics.
+- Core mood: dark cinematic science fiction, quarantine politics, evidence survival, no-dimensional infection horror.
+- Current protagonist: Daren Voss, known under Black Ark protocol as Witness One.
+- Current private crew name: Dead World Crew.
+- Current location: Shadow Dock 9, Black Ark Accord quarantine facility on the outer perimeter of The Crown Below.
+- Current time: approximately 50 years after the Fall of Cepla.
+
+====================================================================
+PART I — WHAT REMAINS OF THE FIRST WORLD
+====================================================================
+
+Cepla was gone.
+
+Not damaged. Not quarantined. Not waiting for rescue behind some patient fog of military language.
+
+Gone.
+
+From low orbit, Daren Voss watched his planet become a white wound in space. He had known Cepla from below, from coolant leaks and military docking clamps and supervisors who shouted because silence felt worse. He had known it as a place that did not love him, but still fed him. A place that processed refugees through clean gates and dirty corridors. A place that promised purity because purity was easier to sell than mercy.
+
+Now it burned into history.
+
+The A-9 Kite had barely survived the launch. It had scraped its wing across Talon Greve’s hangar frame, showered sparks into rain, folded its landing gear too early, and smashed its belly against the pad hard enough to make every alarm inside the cockpit scream at once.
+
+Talon had shouted from the rear ramp:
+
+“Ramp! Ramp! Ramp!”
+
+Daren, hands shaking on controls he only half-understood, had hit the wrong switch.
+
+The Kite dropped. Metal buckled. Its hull integrity fell from eighty-four percent to seventy-one before the ship had even properly left the ground.
+
+Chief Harlan Rusk, bleeding and half-broken inside the engine crawlspace, yelled the sort of practical truth that had kept dock workers alive for decades.
+
+“That was not the ramp!”
+
+Then somehow, through bad luck, desperate hands, and the ship’s own impossible hunger to live, the Kite launched.
+
+Greve Scrap & Salvage vanished beneath them under an orbital strike.
+
+But the first strike had only been Cepla Command cleaning up what Command understood.
+
+The second strike belonged to something else.
+
+An unknown black vessel, smooth and geometric, emerged from behind the planet’s night-side shadow. No engine flare. No visible guns. No heat signature that made sense. The Kite’s systems failed to classify it.
+
+UNKNOWN ORBITAL ASSET DETECTED.
+IDENT SIGNATURE: NON-FEDERATION.
+TECHNOLOGY PROFILE: UNMATCHED.
+SOURCE: REDACTED / IDF-CLASS BLACK.
+
+Then a white-black beam fell through the atmosphere and erased the scrapyard in a perfect circular wound.
+
+Talon watched everything he had built disappear without smoke, without debris, without the dignity of ruin.
+
+“They didn’t strike the infected,” he said.
+
+Rusk understood before Daren wanted to.
+
+“No. They struck the evidence.”
+
+The flight recorder core in the go-bag clicked.
+
+The Origin token turned black-cold.
+
+Then the unknown vessel shifted its attention toward them.
+
+The Kite’s HUD drew a targeting line from the impossible ship to the damaged cockpit.
+
+WE ARE OBSERVED.
+
+Daren forced the Kite into Cepla’s debris field. He did not fly like a pilot. He flew like a dock technician trying to make a broken machine survive another ten seconds. A white-black lance tore through the orbital junk behind them. A satellite carcass struck the Kite’s left wing. Hull integrity fell to fifty-eight.
+
+They survived only because the debris hid them for a moment.
+
+Below them, Cepla began to die properly. Not from a single blast, but from cascading fractures. White-black lines spread across the planet like cracks in glass. Cities disappeared beneath atmospheric fires. Oceans boiled into stormfronts. Defense grids failed one by one.
+
+Then Patient Zero spoke through every channel in Daren’s own voice.
+
+“I am not dead.”
+
+The final buried file inside Mara Ell’s recorder unlocked.
+
+Text, not voice, translated through the Kite:
+
+If Cepla falls, do not assume containment failed.
+Assume containment was never the mission.
+Patient Zero survives planetary loss.
+The infection does not need a planet.
+It needs carriers.
+It needs witnesses.
+It needs doors.
+
+The cockpit went silent.
+
+Then the Kite offered the only way out.
+
+ORIGIN VECTOR STILL AVAILABLE.
+
+Normal warp was unavailable. The ship was too damaged. But the Origin token could couple into the engine-control socket and turn Daren himself into a navigation reference.
+
+The survival probability was sixty-one percent.
+
+Identity loss probability: unknown.
+
+Talon said what any sane person would say.
+
+“No, I do not recommend feeding cursed alien coins into engines.”
+
+Outside, the IDF vessel cleared the debris field piece by piece.
+
+Daren inspected the engine-control socket first. It was not normal hardware. It sat in the cockpit console like a circular wound lined with moving grooves. Rusk saw it through a service display and said the obvious.
+
+“That is not Kite hardware.”
+
+The socket opened like an eye.
+
+The Origin token floated over it.
+
+Daren pushed it in.
+
+For half a second, Daren Voss was nowhere.
+
+Then every light in the Kite turned black-gold.
+
+ORIGIN VECTOR CONFIRMED.
+DOOR MAN ACCEPTED.
+CREW ANCHORS: THREE.
+MEMORY BLEED: ACTIVE.
+DO NOT OPEN YOUR EYES TO THE WRONG VERSION.
+
+Rusk’s voice cut through the impossible.
+
+“Voss, hold your name!”
+
+Talon followed.
+
+“Daren! Say your damn name!”
+
+The Kite folded inward.
+
+Cepla, the IDF vessel, the debris field, the burning planet — all stretched into vertical lines.
+
+Something on the other side used Daren’s voice.
+
+“Door man.”
+
+The Kite jumped.
+
+====================================================================
+PART II — FIFTY YEARS LATE
+====================================================================
+
+When Daren came back to himself, reality had the wrong temperature.
+
+He gripped the cockpit edge until his fingers hurt and said the words slowly, like a maintenance callout.
+
+“My name is Daren Voss.”
+
+The cockpit lights flickered.
+
+“I am on the A-9 Kite.”
+
+A seam in the wall stopped breathing.
+
+“Rusk and Talon are real.”
+
+From the engineering crawlspace, Rusk coughed hard.
+
+“Damn right I’m real.”
+
+Talon groaned from the rear deck.
+
+“Unfortunately.”
+
+The Kite accepted the identity anchor.
+
+LOCATION: UNKNOWN.
+SYSTEM MAP: NO MATCH.
+CEPLA SIGNAL: LOST.
+IDF SIGNAL: LOST.
+PATIENT SIGNAL: DISTANT / NOT ABSENT.
+
+Outside was not normal space. No trade lanes. No known constellations. No familiar star-map. Only a black-blue void filled with pale vertical bands of light, like curtains hanging in space.
+
+Ahead drifted something enormous.
+
+Not a planet.
+Not a station.
+Not a gate.
+Maybe all three, broken and forced into a ring.
+
+The Kite tried to match the stars to known Cepla-era charts.
+
+It failed.
+
+Then it adjusted forward.
+
+Ten years.
+Twenty.
+Thirty.
+Forty.
+Fifty.
+
+The map locked.
+
+TEMPORAL DISPLACEMENT CONFIRMED.
+UNIVERSE MATCH: SAME.
+DIMENSIONAL LAYER: OFFSET.
+CHRONOLOGICAL DRIFT: +50 YEARS APPROXIMATE.
+CEPLA SYSTEM STATUS: ABSENT FROM ACTIVE REGISTRY.
+
+Rusk stared at the display.
+
+“Fifty years…”
+
+Talon turned slowly toward Daren.
+
+“My yard’s been gone half a century?”
+
+The Kite answered with machine cruelty.
+
+GREVE SCRAP & SALVAGE: NO ACTIVE RECORD.
+PORT MERCY: NO ACTIVE RECORD.
+CEPLA: CLASSIFIED RUIN ZONE / QUARANTINE MYTH.
+
+The ring ahead pulsed once.
+
+A warning signal crawled through static:
+
+If you arrived from Cepla, do not transmit your names.
+Do not approach the Crown unless your dead followed you.
+Do not answer voices from before the Fall.
+All clean survivors report to Black Ark Relay Seven.
+All marked survivors remain outside the ring.
+
+The Origin token, fused into the engine, turned warm for the first time since the jump.
+
+The ship printed a phrase across the cockpit glass:
+
+THE CROWN BELOW.
+
+Rusk whispered, “Below wasn’t a place.”
+
+Daren answered before he fully understood why.
+
+“It was a time.”
+
+====================================================================
+PART III — BLACK ARK RELAY SEVEN
+====================================================================
+
+They did not transmit their names.
+
+That was the first smart thing they did in the future.
+
+Daren used the damaged Kite systems to scan Black Ark Relay Seven passively. The relay’s warnings were layered and repetitive, designed for people too frightened to think clearly.
+
+CLEAN CHANNEL ONLY.
+DO NOT BROADCAST PERSONAL NAMES.
+DO NOT BROADCAST BIRTHPLACE.
+DO NOT BROADCAST PRE-FALL MEMORY ANCHORS.
+
+The reason came next.
+
+Marked survivors were not just sick people. They were people whose identities could be copied, indexed, or called back by Patient-linked systems.
+
+Names had become handles.
+Birthplaces had become coordinates.
+Memories had become doors.
+
+The relay accepted dead-record proof: machine evidence from events that had been erased, denied, quarantined, or overwritten.
+
+Daren still had the flight recorder core.
+
+The safest bundle was machine truth only:
+- Mara Ell / Juno-3 flight recorder hash.
+- Origin-jump residue from the A-9 Kite.
+- Cepla collapse scan residue.
+
+No names. No voice. No memory phrase. No full scan of the fused Origin token.
+
+They transmitted.
+
+BLACK ARK RELAY SEVEN responded:
+
+DEAD-RECORD BUNDLE RECEIVED.
+MATCH FOUND: JUNO-3 / MARA ELL / KHARA-7 TRANSIT HOLD.
+MATCH FOUND: CEPLA TERMINAL EVENT.
+MATCH FOUND: ORIGIN-COUPLED VESSEL TRACE.
+STATUS: PRE-FALL WITNESS CRAFT CONFIRMED.
+
+Then came the warning.
+
+ONE OR MORE ABOARD ARE MARKED.
+PILOT-LINKED ORIGIN DESYNC DETECTED.
+PATIENT SIGNAL HAS NOT LOST YOUR TRAIL.
+
+Seven matte-black drones detached from the dark around the relay.
+
+Veil-class Quarantine Shepherds.
+
+They were not welcoming ships. They were not execution craft either. They were shepherd dogs, built after the galaxy learned that identity itself could become infected.
+
+Their instructions were clean text:
+
+FOLLOW VECTOR.
+NO SPEECH BROADCAST.
+NO MANUAL DOCKING BY MARKED PILOT.
+ORIGIN ENGINE MUST REMAIN COLD.
+
+The Kite’s Origin engine did not like that.
+
+It began to warm again, pulling toward The Crown Below. Daren, watched by Rusk and Talon, cooled it manually using ship logic: emergency coolant bleed, a low-power isolation loop, Rusk’s engine bridge limiter, Talon’s capacitor bridge, and the spare power-bank cell as a sacrificial regulator.
+
+The power-bank cell burned out.
+
+The engine cooled to cold standby.
+
+The Crown pull was suppressed.
+
+The seven drones guided them to Quarantine Shadow Dock 9.
+
+====================================================================
+PART IV — SHADOW DOCK 9
+====================================================================
+
+Shadow Dock 9 did not welcome them like heroes.
+
+It received them like evidence that might bite.
+
+The A-9 Kite docked in a black quarantine bay built into the outer perimeter of The Crown Below. The Black Ark Accord emblem appeared everywhere: three broken circles around a black star.
+
+A diplomat waited behind quarantine glass.
+
+Tall. Controlled. Face partly hidden behind a transparent breathing veil. Their coat carried the same broken-circle seal.
+
+WELCOME, PRE-FALL WITNESS CRAFT.
+DO NOT SPEAK YOUR NAMES.
+YOU MAY CALL ME: ENVOY NARA VELL.
+I REPRESENT THE BLACK ARK ACCORD.
+
+Talon muttered, “New government?”
+
+Rusk replied, “New world order.”
+
+Vell answered through text:
+
+AFTER CEPLA, THERE WAS NO SINGLE FEDERATION.
+THERE WERE SURVIVORS, LIARS, CLEAN WORLDS, BURNED WORLDS, AND THOSE WHO PRETENDED THEY HAD WARNED US.
+THE BLACK ARK ACCORD WAS BUILT FROM WHAT REMAINED.
+
+Daren asked for political asylum for all three crew and demanded medical screening first. No hatch opening until safety terms were clear.
+
+Black Ark accepted.
+
+The three were labeled:
+- Witness One: Daren Voss, marked survivor.
+- Witness Two: Harlan Rusk, injured pre-Fall witness.
+- Witness Three: Talon Greve, viable pre-Fall witness.
+
+The hull-first medical scan confirmed no active infection aboard, but marked Daren as Origin-desynchronized and threshold-reactive. The A-9 Kite was classified as Origin-coupled with trace Patient-signal residue.
+
+The hatch was allowed to open, but Daren was forbidden from touching it.
+
+Rusk opened it.
+
+Daren exited last, with Rusk and Talon visible as anchors.
+
+The corridor lights flickered black-gold as he crossed the threshold.
+
+MARKED THRESHOLD RESPONSE DETECTED.
+DO NOT TOUCH WALLS.
+DO NOT SPEAK NAME.
+ANCHORS MAINTAIN VISUAL CONTACT.
+
+Rusk said, “Voss. Look at me.”
+
+Talon stepped into view.
+
+“Eyes here, Door Man. Not the walls.”
+
+Daren focused on them.
+
+The corridor stabilized.
+
+For once, a door shut behind him and nothing followed.
+
+====================================================================
+PART V — DOCTORS, DIPLOMATS, AND MEN WHO WANT TO OWN EVIDENCE
+====================================================================
+
+The medical chamber looked like a courtroom with better lighting.
+
+Dr. Sela Morr entered wearing a dark grey medical coat. Silver hair pulled tight. Old burn grafts along one side of her neck. A synthetic left arm built for work, not vanity.
+
+BLACK ARK MEDICAL AUTHORITY.
+DR. SELA MORR.
+Chief Quarantine Physician, Shadow Dock 9.
+Clearance: Accord Medical / Marked Survivor Division.
+
+She typed:
+
+Witness One requires immediate treatment.
+Witness Two requires respiratory and blood stabilization.
+Witness Three requires implant isolation scan.
+The ship requires containment.
+The asylum request requires political delay.
+
+Then another figure appeared.
+
+Councillor Valek Orr, Security Council Liaison, Accord Continuity Bloc.
+
+He wanted the recorder. The ship. Full disclosure of the Origin jump.
+
+Envoy Vell insisted the crew were witnesses before they were assets.
+
+Dr. Morr cut both of them off.
+
+“Medical priority overrides political theater. Treat first. Argue after.”
+
+Daren accepted treatment while staying awake. Morr’s drones injected anti-shock stabilizer, wrapped his ankle in a smart-brace, and sealed his ribs with a pressure-web.
+
+Health rose from 44 to 57.
+
+Daren received an Identity-Safe Slate, a text-only device with no microphone, no face camera, and no biometric login.
+
+He asked Morr to define “marked” medically.
+
+Marked means your nervous system has been used as a reference point by an Origin process. Your body is still yours. Your identity is still yours. But certain systems may recognize you as a threshold object.
+
+Talon asked, “Threshold object?”
+
+Morr replied, “A living door handle.”
+
+Nobody liked that.
+
+Especially Daren.
+
+The black flight recorder core was sealed in a Black Ark Quarantine Evidence Sleeve. It remained in crew possession.
+
+Valek objected.
+
+Dr. Morr replied, “Objection ignored until patient stops bleeding.”
+
+====================================================================
+PART VI — THE DEAD WORLD CREW
+====================================================================
+
+Eventually, the crew got ten minutes alone.
+
+No guards. No Envoy. No Councillor. Passive medical monitoring only.
+
+Just Daren, Rusk, and Talon.
+
+Three men from a dead world.
+
+They inspected the room like survivors: door, vents, glass, corners, medical panel, recorder sleeve, table lines, obvious places where microphones would hide.
+
+Then Daren typed:
+
+We are alive. That is the first thing.
+Ship is locked. Recorder is ours.
+They are not clean, but they are not IDF.
+We stay together.
+
+Rusk nodded.
+
+“Agreed.”
+
+Talon leaned back.
+
+“For now.”
+
+Daren looked at him.
+
+Talon exhaled.
+
+“Fine. Together.”
+
+They formed the Crew Recorder Pact:
+- The recorder is not surrendered without all three agreeing.
+- No one opens or plays memory-anchor phrases alone.
+- No one trades the recorder for personal freedom.
+- If one crew member is detained, the other two do not sign anything under pressure.
+- If Daren desynchronizes, Rusk and Talon decide whether the recorder moves.
+
+Rusk then said the hard thing.
+
+“Voss… if the thing following us starts wearing you better than you wear yourself, we need a rule.”
+
+Talon gave the knife its shape.
+
+“If you become a door for Patient Zero, we close you.”
+
+Daren understood.
+
+He typed:
+
+If I stop recognizing you two, I am not cleared for doors, ship controls, recorder access, or sleep.
+
+This became the Daren Anchor Rule:
+- Daren must be watched by Rusk or Talon during door/hatch access.
+- Daren must be watched during Origin engine access.
+- Daren must be watched during recorder access.
+- Daren must not sleep unanchored.
+- If he stops recognizing Rusk and Talon, he is temporarily compromised until stabilized.
+
+Talon then decided he refused to be Witness Three forever.
+
+“We need a name that isn’t Witness One, Two, Three. I refuse to be a number invented by a room.”
+
+Rusk said, “Please don’t.”
+
+Talon ignored him.
+
+“Dead World Crew.”
+
+Rusk opened one eye.
+
+“That is terrible.”
+
+Talon shrugged.
+
+“Accurate.”
+
+“Fine,” Rusk said. “Until someone with taste survives long enough to improve it.”
+
+And somehow, that sealed it better than any oath.
+
+====================================================================
+PART VII — ASYLUM SHIELD
+====================================================================
+
+When Envoy Vell, Dr. Morr, Valek, and Advocate Ilyr Sen returned, Daren did not give up the recorder.
+
+He requested:
+- Written asylum protections for all three witnesses before evidence verification.
+- Definition of marked survivor rights under Black Ark law.
+- A legal observer separate from Councillor Valek Orr.
+- Time to inspect the asylum document for loopholes.
+
+Advocate Ilyr Sen confirmed:
+- Valek was not neutral.
+- Witnesses may request asylum before evidence verification.
+- Marked status does not erase legal personhood.
+
+Marked survivors were legally classified as Protected Bio-Identity Risk Persons.
+
+They were still persons.
+
+Dangerous, yes.
+Restricted, yes.
+Owned, no.
+
+Dr. Morr said it cleanly:
+
+“Marked means dangerous. It does not mean owned.”
+
+The first asylum shield draft was useful but dangerous. The crew identified loopholes:
+1. “Active infection” needed medical confirmation, not security opinion.
+2. Tribunal review needed a fixed deadline.
+3. Recorder verification needed crew control, not merely crew observation.
+4. Protective quarantine could not allow ship “safety modifications.”
+5. Identity-anchor questions needed legal and medical approval.
+6. A later amendment prevented provocation-based security escalation.
+
+Valek tried to pressure the room by signaling a guard.
+
+Daren spotted it.
+
+Rusk confirmed it.
+
+Talon almost snapped.
+
+Dr. Morr, Envoy Vell, and Advocate Sen recorded the pressure and blocked escalation.
+
+The crew demanded word-for-word confirmation of the two most important clauses.
+
+Recorder Control:
+The pre-Fall flight recorder core remains in crew possession under quarantine evidence sleeve. No full surrender, unrestricted copy, memory-anchor phrase playback, public upload, Security Council seizure, or unsupervised forensic extraction before first tribunal intake. Verification only through limited machine hash, dead-record matching, and non-identity technical comparison under witness observation and independent legal oversight.
+
+A-9 Kite Non-Seizure:
+The A-9 Kite remains in protective quarantine at Berth 9-A and is not confiscated, forfeited, abandoned, salvageable, strategic property, or Accord-owned material during temporary protected witness status. No physical alteration, deep Origin-engine scan, artifact-interface attempt, hull breach, component removal, navigation extraction, ownership transfer, or operational reclassification without crew consent, medical authorization, diplomatic witness-protection approval, and independent legal observation.
+
+The crew accepted the amended temporary asylum shield.
+
+The legal system sealed it.
+
+TEMPORARY ASYLUM SHIELD ACCEPTED.
+WITNESS CODES ACTIVE.
+WITNESS ONE: PROTECTED MARKED SURVIVOR.
+WITNESS TWO: PROTECTED PRE-FALL WITNESS.
+WITNESS THREE: PROTECTED PRE-FALL WITNESS.
+EVIDENCE STATUS: CREW-CONTROLLED.
+VESSEL STATUS: PROTECTIVE QUARANTINE / NON-SEIZED.
+TRIBUNAL INTAKE DEADLINE: 18 HOURS.
+
+Valek said, “Protection is not freedom.”
+
+Morr answered, “It is also not ownership.”
+
+====================================================================
+PART VIII — FIRST REST
+====================================================================
+
+Daren asked for medical restabilization before recorder verification.
+
+Dr. Morr agreed.
+
+“Exhaustion makes marked survivors easier to pull, copy, or confuse.”
+
+Rusk translated:
+
+“You need sleep before you become a haunted doorbell.”
+
+Morr proposed Anchor Sleep Protocol:
+- Daren sleeps in a monitored quarantine room.
+- Rusk and Talon remain visible through glass or feed.
+- No open voice comms.
+- No names spoken.
+- No visible doors from Daren’s bed angle.
+- Hatch/door access locked away from him.
+- Identity-Safe Slate within reach.
+- Wake phrase: “Three anchors hold.”
+
+Talon requested a stick.
+
+Morr approved a padded restraint baton for non-injury use.
+
+Talon was pleased.
+
+Daren slept.
+
+He dreamed of Cepla as a hallway.
+
+Every door had his handprint.
+
+Behind one door, Mara Ell whispered:
+
+“We are bait.”
+
+He did not open it.
+
+Behind another, his own voice said:
+
+“Door man.”
+
+He did not open it.
+
+Then the sleep monitor showed the wake phrase:
+
+THREE ANCHORS HOLD.
+
+The dream lost its grip.
+
+He slept deeper.
+
+No Patient-active echo manifested.
+No sleepwalking.
+No door event.
+No recorder activation.
+
+Health rose from 57 to 68.
+
+Tribunal deadline fell to approximately 14 hours.
+
+====================================================================
+PART IX — MARA ELL’S RECORDER
+====================================================================
+
+After rest, Dr. Morr cleared Daren for a conditional evidence session.
+
+He was not healthy.
+
+He was usable.
+
+The recorder verification began under crew control:
+- Daren seated and awake.
+- Rusk and Talon visible as anchors.
+- No spoken names.
+- No memory-anchor playback.
+- No full recorder extraction.
+- No evidence surrender.
+
+Valek was present but restricted behind a legal boundary line.
+
+The recorder sleeve rested in front of Daren.
+
+He placed it onto the evidence pedestal himself.
+
+The pedestal did not take it.
+It scanned through the sleeve.
+
+LIMITED HASH VERIFICATION ONLY.
+NO MEMORY PLAYBACK.
+NO FULL COPY.
+WITNESS CONTROL ACTIVE.
+
+The recorder clicked once.
+
+Mara Ell’s file opened as data, not voice.
+
+The proof came in fragments.
+
+Fragment 1 — Khara-7 Was Not Empty
+Khara-7 Transit Hold was registered as abandoned refugee processing infrastructure. In truth, it was an active subterranean Origin-biological containment site.
+
+Rusk said, “Transit Hold. They used a refugee name to hide a lab.”
+
+Vell replied that this had been suspected for thirty years.
+
+Now it was proven.
+
+Fragment 2 — The IDF Had Prior Access
+The recorder showed unauthorized docking clearance issued by an IDF-linked vessel authority.
+
+Signature family:
+IDF-CLASS BLACK / ORIGIN ACCESS GROUP.
+
+Clearance phrase:
+CONTINUITY THROUGH NONLOCAL BIOLOGY.
+
+Talon said, “That sounds like a crime wearing a university degree.”
+
+Dr. Morr explained that it meant they were studying consciousness transfer through infection-adjacent systems.
+
+Fragment 3 — Patient Zero Was Transported Before Cepla
+Khara-7 to Greyline Refugee Fleet cover route to Juno-3 to Port Mercy intake vector.
+
+Internal label:
+PZ-01 / FIRST VIABLE BRIDGE.
+
+Secondary label:
+PATIENT ZERO.
+
+Advocate Sen confirmed the legal implication: Patient Zero existed before Cepla.
+
+Dr. Morr said the sentence that changed the case:
+
+“Cepla was not birthplace. Cepla was delivery point.”
+
+Fragment 4 — Cepla Was Marked as Witness Burn Site
+A hidden IDF routing tag classified Port Mercy under:
+WITNESS BURN SITE / CIVILIAN TRUTH SUPPRESSION NODE.
+
+Rusk gripped the table.
+
+“They named it before it happened.”
+
+Talon’s voice went quiet.
+
+“My yard was dead before I saw the beam.”
+
+Fragment 5 — The Erasure Vessel’s Name
+A sensor image burst identified the ship class that erased the zone.
+
+Designation:
+NULL SOVEREIGN.
+
+Class:
+Crownless Authority Platform.
+
+Function:
+witness erasure / Origin event control / planetary sterilization.
+
+Command chain:
+redacted, non-Federation, nonpublic.
+
+Dr. Morr summarized:
+
+“They built ships to act above governments.”
+
+Envoy Vell said the Accord Council would need to see it.
+
+Valek answered too fast:
+
+“The Accord Council will panic.”
+
+Vell’s reply was cold.
+
+“Good.”
+
+====================================================================
+CURRENT STRICT CANON SUMMARY
+====================================================================
+
+World:
+CEPLA-00987B: The Last Clean Star.
+
+Current location:
+Shadow Dock 9, Black Ark Accord quarantine/evidence facility on the outer perimeter of The Crown Below.
+
+Current phase:
+Post-rest evidence session complete. Mara Ell recorder verified under crew control. Temporary Asylum Shield active. Tribunal intake deadline approximately 14 hours.
+
+Core crew:
+- Daren Voss / Witness One: protected marked survivor, Health 68/100, Origin desynchronization active but calmer, threshold-reactive, evidence carrier, Door Man.
+- Harlan Rusk / Witness Two: protected pre-Fall witness, stabilized, exhausted, guilt-heavy, crew anchor.
+- Talon Greve / Witness Three: protected pre-Fall witness, scarred salvage owner displaced by 50 years, angry, grief-driven, crew anchor.
+
+Private crew identity:
+Dead World Crew.
+
+Key legal protections:
+- Temporary Asylum Shield active.
+- Recorder remains crew-controlled.
+- A-9 Kite is protected quarantine / non-seized.
+- No full recorder surrender or unrestricted copy before tribunal intake.
+- No deep Origin-engine scan or ship alteration without layered consent.
+- No provocation-based security escalation.
+- No forced sedation of Daren without anchor protocol and medical cause.
+- Marked survivors remain legal persons.
+
+Key allies:
+- Envoy Nara Vell: Black Ark Accord diplomat; procedural ally; supports protected witness process.
+- Dr. Sela Morr: Chief Quarantine Physician; medical ally; blunt, protective, anti-abuse.
+- Advocate Ilyr Sen: independent legal observer; protects document integrity and witness rights.
+
+Key political threat:
+- Councillor Valek Orr: Security Council Liaison / Continuity Bloc; wants security control over evidence and ship; blocked but still dangerous.
+
+Key enemies/threats:
+- Patient Zero: survived Cepla, Patient signal distant but not gone.
+- IDF Splinter / IDF-CLASS BLACK / Origin Access Group: hidden architecture behind the Patient Zero transfer.
+- NULL SOVEREIGN: IDF Crownless Authority Platform; erasure vessel; planetary/witness sterilization capability.
+- The Crown Below: quarantined megastructure / Origin wound / archive-gate hybrid; aware, not fully controlled by Black Ark.
+- Identity harvesting / Patient-linked name risk.
+- Future political fracture.
+
+Key evidence:
+- Black flight recorder core from Juno-3, sealed in Black Ark Quarantine Evidence Sleeve.
+- Verified proof: Khara-7 active lab, IDF prior access, Patient Zero before Cepla, Port Mercy as Witness Burn Site, NULL SOVEREIGN identity.
+- Mara Ell pilot ID.
+- Half-burned note: “We are bait.” Dangerous memory-anchor phrase; do not read aloud casually.
+- Port Mercy Intake Lane 4 map.
+- Maintenance reader with relay photo L4B_MAINT_CAPTURE_0716.
+- Class 4 clearance card.
+- Dock ID badge.
+
+Ship:
+- A-9 Kite.
+- Location: Quarantine Berth 9-A.
+- Status: protective quarantine / non-seized.
+- Hull integrity: 58%.
+- Origin engine: cold standby.
+- Origin token: fused into engine-control socket.
+- Talon’s pulse shotgun: unloaded and sealed aboard Kite.
+- Ship cannot be touched, cut, deeply scanned, reclassified, or operated without crew consent, medical authorization, diplomatic witness-protection approval, and independent legal observation, unless confirmed active emergency.
+
+Daren conditions:
+- Health: 68/100.
+- Marked survivor.
+- Origin desynchronization active but calmer.
+- Threshold-reactive: doors/hatches/crossings can trigger black-gold response.
+- No Patient-active identity echo detected during controlled sleep.
+- Door compulsion resisted in dream.
+- Cannot access doors, ship controls, recorder, Origin systems, or sleep alone.
+- Wake/anchor phrase: “Three anchors hold.”
+
+Inventory controlled by Daren/crew:
+- Identity-Safe Slate.
+- Flight recorder core in Quarantine Evidence Sleeve.
+- Go-bag under controlled access.
+- Damaged dock armor.
+- Medical ankle smart-brace.
+- Rib pressure-web.
+- Dock ID badge.
+- Class 4 card.
+- Tool belt.
+- Work gloves.
+- Mara Ell pilot ID.
+- Half-burned note.
+- Port Mercy Lane 4 map.
+- Maintenance reader.
+- Disabled locator tag.
+- Emergency med-case.
+- Anti-shock injector unused.
+- 2 breach masks.
+- Burn foam partly used.
+- Stitch gel partly used.
+- 1 water purification ampoule.
+- 1 sealed nutrient paste.
+- 1 sealed water pouch.
+- 1 filter mask.
+- Compact trauma scanner.
+- Seal tape.
+- Disposable gloves.
+- Empty sample pouch.
+- Utility tunnel map fragment.
+- Maintenance rover key-chip.
+- Utility tape partly used.
+- 1 small power cell.
+- Rusted pry bar.
+- 3 flare sticks.
+- Half-charged radio battery.
+- Clean worker jacket.
+- Old pocket multitool.
+- Thin blanket.
+
+Lost/used:
+- Origin token fused into Kite.
+- Spare power-bank cell destroyed cooling Origin engine.
+- Pain blocker patch used.
+- Half-full water bottle consumed.
+- Protein pack partly eaten.
+- Class 5 pulse pistol ditched on Cepla.
+- Personal sidearm lost in Lane 4.
+- Maintenance rover destroyed/lost.
+- Talon’s shotgun sealed aboard Kite.
+
+====================================================================
+WORLD STATE CAPSULE
+====================================================================
+
+World Name:
+CEPLA-00987B: The Last Clean Star
+
+World ID:
+CEPLA-00987B-LASTCLEANSTAR
+
+Engine Model:
+Future Infection Engine + Mythic Fantasy layer
+
+Difficulty:
+Classic, now high consequence / political-survival intensity
+
+Genre:
+Military sci-fi survival horror, no-dimensional infection, post-Fall interstellar politics
+
+Tone:
+Cinematic, tense, legally dangerous, morally grey, cosmic horror beneath procedure
+
+Visual Style:
+Black Ark matte-black quarantine tech, white-blue medical light, black star emblem with three broken circles, dark metal chambers, Origin black-gold geometry, damaged worker armor, future legal-medical dystopia.
+
+Current Location:
+Shadow Dock 9, Black Ark Accord briefing/evidence chamber near The Crown Below
+
+Current Time/Phase:
+Approximately 50 years after Cepla’s Fall; post-rest evidence verification complete; tribunal intake in about 14 hours
+
+Player Status:
+Daren Voss / Witness One; protected marked survivor under temporary asylum shield; Health 68/100; Origin desynchronization active but calmer
+
+Important NPCs:
+Harlan Rusk / Witness Two; Talon Greve / Witness Three; Dr. Sela Morr; Envoy Nara Vell; Advocate Ilyr Sen; Councillor Valek Orr
+
+Factions:
+Black Ark Accord; Black Ark Security Council / Continuity Bloc; Federation Remnant Councils; IDF Splinter Cells / Origin Access Group; Clean World League; Choirless Zones; Free Salvage Marches
+
+Known Threats:
+Patient Zero; Patient signal; NULL SOVEREIGN; Valek’s security pressure; The Crown Below; identity harvesting; political seizure attempts; Origin engine instability
+
+Canon Events:
+Cepla destroyed; Kite jumped 50 years forward; Black Ark verified Dead World Crew as pre-Fall witnesses; asylum shield accepted; Mara Ell recorder proves IDF involvement and Patient Zero predated Cepla.
+
+Open Mysteries:
+Who commanded NULL SOVEREIGN?
+Where is Patient Zero physically?
+Why did the A-9 Kite accept the Origin token?
+What is The Crown Below really?
+Which Black Ark factions can be trusted?
+What happened to the wider Federation?
+Can Daren’s door condition be cured or only managed?
+
+Active Quests:
+1. Survive Shadow Dock 9 tribunal intake.
+2. Protect recorder and prevent evidence seizure.
+3. Protect A-9 Kite from reclassification or deep Origin scan.
+4. Learn who in the future can be trusted.
+5. Determine Patient Zero’s current reach.
+6. Investigate NULL SOVEREIGN and IDF Origin Access Group.
+7. Keep Daren anchored and prevent identity compromise.
+
+Image Style Notes:
+Use cinematic dark sci-fi, Black Ark emblem, quarantine blue-white light, matte black surfaces, black-gold Origin effects, high-detail game-like framing, no visible text unless specifically requested.
+
+Continuation Prompt:
+Continue CEPLA-00987B: The Last Clean Star from Shadow Dock 9 after Mara Ell’s recorder verification. Daren Voss / Witness One has Health 68/100 and is a protected marked survivor under a Temporary Asylum Shield. Rusk and Talon are protected witnesses and crew anchors. The Dead World Crew controls the recorder. The A-9 Kite is non-seized in Quarantine Berth 9-A, with the Origin token fused into its engine. The recorder has proven Khara-7 was an active Origin-biological site, the IDF had prior access, Patient Zero existed before Cepla, Port Mercy was pre-marked as a Witness Burn Site, and the erasure vessel is NULL SOVEREIGN. The next stage is tribunal preparation, political fallout inside Black Ark, and deciding how to expose the evidence without getting seized, silenced, or followed by Patient Zero.
+
+====================================================================
+END OF FILE
+====================================================================
