@@ -1,0 +1,91 @@
+╔════════════════════════════════════════════════════════════════╗
+║                    GAME PROJECT - QUICK START                  ║
+║                                                                ║
+║  Your game is ready to run! Follow these 3 simple steps:       ║
+╚════════════════════════════════════════════════════════════════╝
+
+STEP 1: EXTRACT
+─────────────────────────────────────────────────────────────────
+Extract this ZIP to: C:\Users\Administrator\Downloads\gamefilesmain3.0\
+
+STEP 2: OPEN COMMAND PROMPT
+─────────────────────────────────────────────────────────────────
+1. Click Windows Start menu
+2. Type: cmd
+3. Press Enter
+4. In the command prompt, type:
+   cd C:\Users\Administrator\Downloads\gamefilesmain3.0
+5. Press Enter
+
+STEP 3: INSTALL & RUN
+─────────────────────────────────────────────────────────────────
+In the same command prompt window, type:
+   npm install
+
+Wait for it to finish (takes 2-5 minutes), then type:
+   npm run dev
+
+A browser window will automatically open your game!
+If not, go to: http://localhost:5173
+
+═══════════════════════════════════════════════════════════════════
+
+✓ Node.js Required
+  Install from: https://nodejs.org/ (if you don't have it)
+
+✓ All Images Fixed
+  All 7 game images are now linked locally
+
+✓ All Paths Updated
+  All code references updated to work on your PC
+
+═══════════════════════════════════════════════════════════════════
+
+WHAT'S BEEN DONE FOR YOU:
+─────────────────────────────────────────────────────────────────
+✅ Created package.json with all dependencies
+✅ Created vite.config.js for build setup
+✅ Created index.html entry point
+✅ Fixed import path (pages → Pages)
+✅ Moved all images to public/ folder
+✅ Updated ALL image references:
+   - GameBackground.jsx
+   - LocationView.jsx
+   - TitleScreen.jsx
+   - DialoguePanel.jsx
+   - Game.jsx
+   - StoryData.js
+   - EndingEngine.js
+✅ Created complete configuration files
+
+═══════════════════════════════════════════════════════════════════
+
+FILES YOU NEED TO KNOW ABOUT:
+─────────────────────────────────────────────────────────────────
+📁 src/                → All your game code
+📁 public/             → All game images (7 images)
+📄 package.json        → Dependencies
+📄 vite.config.js      → Build configuration
+📄 index.html          → HTML entry point
+📄 README.md           → Full documentation
+
+═══════════════════════════════════════════════════════════════════
+
+TROUBLESHOOTING:
+─────────────────────────────────────────────────────────────────
+❌ "npm is not recognized" → Install Node.js from nodejs.org
+❌ "Port 5173 in use" → Close other apps or restart your computer
+❌ "Cannot find module" → Make sure npm install completed fully
+❌ Images not showing → Refresh the browser page
+
+═══════════════════════════════════════════════════════════════════
+
+NEED HELP?
+─────────────────────────────────────────────────────────────────
+1. Check README.md for detailed documentation
+2. Make sure you're in the correct directory
+3. Make sure Node.js is installed (https://nodejs.org/)
+
+═══════════════════════════════════════════════════════════════════
+
+YOUR GAME IS READY TO RUN! 🎮

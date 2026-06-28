@@ -1,0 +1,340 @@
+CEPLA-00987B: THE LAST CLEAN STAR
+Chapter One — Lane 7 Opens
+Unfinished Story Draft / Book-Style Source File
+
+NOTE FOR FUTURE CONTINUATION:
+This file is written in a story/book style. It expands the events of play into prose, fills in background where useful, and keeps the current canon persistent. Future images may be referenced as visual continuity notes. This is not the strict save log; use the separate memory file for exact state, inventory, and mechanical continuation.
+
+IMAGE REFERENCES CREATED SO FAR:
+- Crash site near Port Mercy: dark rainy sci-fi night scene, small wreck, emergency glow.
+- First-person crash-site view: Daren’s gloved hands, damaged craft, distant car, gritty interface mood.
+- Apartment evidence scene: hidden recorder core, satchel items, Origin token.
+- Apartment preparation scene: Daren geared up before emergency shift.
+- Intake Lane 4 security checkpoint scene.
+- Lane 4 locker room scene with Daren’s sidearm locked away.
+- Lane 4-B damaged medical transport scene.
+- Lane 7 maintenance overlook scene.
+- Lane 7 bulkhead/catwalk emergency scene.
+- Satellite/HUD strike view of Port Mercy.
+- Burning port/city evacuation scene.
+- First-person strike aftermath scene.
+- Tense rover ride through flooded tunnel with Rusk injured.
+
+SECTION 1 — THE LAST CLEAN STAR
+
+Cepla was called the last clean star by people who had never been poor enough to live under its docks.
+
+From orbit, the planet looked holy: white city-lattices wrapped around blue continents, federation towers rising like polished bone, traffic lanes glowing in clean gold across the atmosphere. The Directorate called it humanity’s protected cradle. The academies called it an unbroken bloodline. The politicians called it a miracle.
+
+Dock workers called it work.
+
+Daren Voss knew Cepla from below.
+
+He knew it from coolant leaks, shift rotations, pressure locks, cargo alarms, overused gloves, and supervisors who only shouted because the alternative was admitting they were afraid. He knew it from Port Mercy, a military-commercial dock complex built over older bones, where federation ships, alien diplomats, refugee craft, and classified military transports all entered the same shining machine and came out processed, filed, and forgotten.
+
+Daren was thirty-six. Class 4 clearance. Former refugee. Dock technician. Soldier when the badge required it. Alone by habit, not choice. Ten years ago he had arrived on Cepla as one of the ones people were polite enough to pity and efficient enough to process. Now he serviced the machines that decided who entered and who waited outside.
+
+He did not know that Cepla’s purity was not merely political.
+
+He did not know that under Port Mercy, beneath Lane 4, Lane 5, and every visible access artery, there was an older quarantine corridor called Lane 7.
+
+He did not know that Lane 7 had not been built to keep sickness out.
+
+It had been built to keep something human in.
+
+SECTION 2 — THE CRASH BEFORE THE WORLD ENDED
+
+The first warning came like an accident.
+
+A splinter-craft came down near Port Mercy in the dark, too fast, too low, dragging fire and failing stabilizers across the sky. Federation secret-service skiffs arrived confused instead of prepared, which told Daren more than any official announcement could have. He moved close when he should have stayed back. He had always had that flaw: the machinery of authority made more sense to him when it was broken.
+
+At the crash site, he found a black flight recorder core, a burnt pilot satchel, and an emergency med-case. The craft bore marks tied to the Greyline Refugee Fleet and Khara-7 Transit Hold. Someone inside screamed for people to move back, not to save themselves but to save everyone else.
+
+Then something inside the wreck hit the metal from the wrong side.
+
+Daren escaped with the evidence.
+
+At home, in his small worker apartment near Port Mercy, he cleaned his boots, hid what he could, and played the recorder. It spoke in fragments.
+
+Cepla control, this is Mercy splinter-craft Juno-3.
+
+Do not open cargo.
+
+Khara-7 was not empty.
+
+They were waiting under the ice.
+
+Seal failed.
+
+It copied his voice.
+
+If this reaches Port Mercy, burn the intake lane.
+
+Tell them—
+
+The audio ended before truth could become language.
+
+The satchel belonged to Mara Ell. Inside were a pilot ID, a Port Mercy Intake Lane 4 quarantine map, a sealed anti-shock injector, a half-burned note reading “If we land, they’ll call us refugees. We are bait,” and a silver religious token marked with a broken circle around three stars.
+
+The word on it was old.
+
+ORIGIN.
+
+Daren hid the flight recorder core under the floor compartment.
+
+The official news said nothing had happened.
+
+SECTION 3 — DAY TWO: LANE 4
+
+Morning came under emergency orders.
+
+All dock personnel with military clearance were to report. Intake Lane 4 maintenance crews were short. Lower gates were faulting. Command wanted the system cleared before intake resumed.
+
+Chief Harlan Rusk messaged Daren personally.
+
+Bring your cutter. Bring clearance. Don’t ask stupid questions on open comms. And Voss… if anyone asks where you were last night, you were home. Understood?
+
+Rusk was rough, short-tempered, and better at caring than admitting it. He knew the docks like an old scar. He also knew enough to be afraid.
+
+At Port Mercy, the world had already shifted. Security was wrong. Not tighter in the normal way. Tighter like the building itself was ashamed of what it contained.
+
+Daren’s sidearm was locked away under a new rule: no sidearms past Lane 4. He entered the work zones with tools, armor, a go-bag, and secrets.
+
+The damaged ship waiting in Lane 4-B was a Veyr-Minos Cooperative Colony diplomatic medical transport: VM-44-LAZARET. Its fall pattern resembled the crash from the night before. Its lower hatch carried the same broken-circle Origin symbol scratched from the inside.
+
+Then Rusk’s voice came through Daren’s comms.
+
+Voss… lower hatch…
+
+But Rusk had not spoken.
+
+Rusk later warned him plainly: if Daren heard him over comms while he was not looking at him, ignore it.
+
+The lower hatch carried ghost open-close commands. A Class 4 diagnostic found pressure instability, clamp desync, locked internal comms, sealed cargo, and an unknown internal relay. Daren inspected the exposed wiring and found a tiny black relay spliced into the line, pulsing like a heartbeat.
+
+Open it, Voss.
+
+The voice was Rusk’s.
+
+Daren asked who it was.
+
+The reply came in many wet voices.
+
+Door man. You open doors.
+
+Daren photographed the relay. The file saved as L4B_MAINT_CAPTURE_0716.
+
+That was when Directorate Continuity Protocol briefly flashed across the facility screens and showed workers a truth they were not meant to see.
+
+Civilian truth release remained prohibited.
+
+Asset preservation priority: genetic continuity, command structure, shield control.
+
+Lane 7 reactivation authorized.
+
+SECTION 4 — LANE 7
+
+Lane 7 lay below the clean machinery of Port Mercy like an old guilt.
+
+The blast doors were enormous, made of black stone-metal and covered with ancient warning marks. Modern adapters and power trunks had been forced onto systems that predated most current maps. A sign identified it:
+
+LANE 7 — LEGACY QUARANTINE ARTERY — AUTHORIZED ACCESS: CLASS 7 / CONTINUITY COMMAND.
+
+The official story said it had last opened three hundred years ago during reactor sickness.
+
+The unofficial story said whole ships went in and nothing came back out.
+
+A Class 5 officer attached Daren to temporary containment support instead of arresting him for the relay photo. That was not mercy. It was containment of a different kind. Daren had seen what others had not. He had become useful, suspicious, and watched.
+
+He received a temporary containment kit: seal tape, disposable gloves, sample pouch, emergency flare tab, and comms isolator clip.
+
+Rusk mouthed one word.
+
+Survive.
+
+Daren worked the Lane 7 transfer power for hours. He replaced a burned coupling, rerouted power through a secondary conduit, sealed heat leaks, and avoided anything black, wet, or pulsing. The system rose to forty-one percent stable. Enough for a partial wake-up.
+
+On break, a hazmat worker told him his grandfather’s version of the story.
+
+Lane 7 was not built to keep sickness out.
+
+It was built to keep something human in.
+
+Daren asked what he meant by human.
+
+The worker said the first quarantine was not aliens and not a plague. It was people. Pure humans. Something changed in them after contact with Origin tech.
+
+Then he told Daren to forget he had spoken.
+
+Daren did not forget.
+
+SECTION 5 — THE TOKEN
+
+Rusk pulled Daren toward the old tunnel to inspect the secondary coolant trunk. He admitted that Command had flagged three things after the crash: the wreck, the relay, and Daren himself.
+
+Daren asked what Rusk meant when he said something was talking to him.
+
+Rusk only knew enough to be terrified. Daren’s comms had picked up impossible voice patterns. Daren had found the relay before Class 5 did. Either he was lucky, or something had noticed him.
+
+Then the earpiece whispered:
+
+Door man is listening.
+
+In the service shadow of Lane 7, Daren inspected the silver Origin token. It was freezing. Then it rose out of his palm under its own gravity, glowing white inside the broken-circle mark. Symbols along Lane 7 answered it, one by one.
+
+The alarms erupted.
+
+TYPE 3 CLASS EVENT.
+
+ORIGIN RESPONSE DETECTED.
+
+The Lane 7 blast doors began unlocking.
+
+Daren snatched the token and hid it, but the process did not stop. No one present understood why the doors were opening. Almost no one knew the token was a key.
+
+Someone, somewhere, had known.
+
+Someone had wanted the person carrying the key to bring it to Lane 7.
+
+The eight days before mass outbreak became a lie, or a myth, or a broken prophecy.
+
+The old doors opened.
+
+SECTION 6 — PATIENT ZERO
+
+Inside Lane 7 sat a ship that had never existed in any record.
+
+Huge. Black. Half-buried in the quarantine artery. Its hull was grown into the walls like bone into flesh. It carried the same broken-circle symbol. It was not like the crashed vessels. The crashed vessels were echoes.
+
+This was the original.
+
+A black warp opened from the ship.
+
+Not flame. Not conventional force. Pressure, darkness, and a sound like every voice in the dock inhaling together.
+
+The closest hazmat team changed first. Panic became violence. Soldiers fired. Officers turned on each other. The bay collapsed into screams, gunfire, alarms, and impossible movement.
+
+Then Patient Zero rose above the old ship.
+
+Human-shaped. Too thin. Too still. Floating in the air like gravity had become optional around it. It did not run. It did not chase. It listened.
+
+The PA system named it.
+
+PATIENT ZERO RELEASE CONFIRMED.
+
+CODE 666 ACTIVE.
+
+SELF-CONTAINMENT IN 90 SECONDS.
+
+Daren looked at it.
+
+Something in him looked back.
+
+Rusk shoved him toward the coolant service catwalk.
+
+They ran.
+
+Daren grabbed a fallen Class 5 pulse pistol and paid for it with pain. His bad ankle twisted and sent white through his vision. Pain became memory: this was the day his body learned the apocalypse before his mind could understand it.
+
+They reached Emergency Bulkhead B-7/4. Daren’s Class 4 card and Rusk’s manual release could open it.
+
+Then the system malfunctioned.
+
+Instead of sealing Lane 7, Port Mercy opened itself.
+
+Hatch control misrouted.
+
+Opening all dock safety doors.
+
+Lane 4, Lane 5, intake corridors, civilian cargo gates, medical transfer passages — the dock unlocked itself while infection moved through it.
+
+The outbreak was no longer contained.
+
+SECTION 7 — THE STRIKE
+
+The surface did not know the truth yet.
+
+It learned through fire.
+
+Secret-service destroyer fighters descended toward Port Mercy. Missiles streaked down to seal what Command could not admit was loose. Daren and Rusk reached the outer lower dock as the first strike hit. The cargo pier became orange light. The shockwave threw Daren into oily water. He surfaced concussed, soaked, half-deaf, and panicking.
+
+Rusk lay on the concrete, unconscious but alive.
+
+Behind them, something screamed from Lane 7. Not in pain. In recognition.
+
+Daren dragged Rusk behind a reinforced dock barrier before the second strike landed. He tried to broadcast a warning through emergency comms.
+
+Port Mercy is breached. Do not open doors.
+
+The warning partially reached the dock channels.
+
+Command overrode it.
+
+Then the infection copied Daren’s voice.
+
+Open the doors. Survivors need help.
+
+That was the moment Daren understood the crash recorder had not been exaggerating. It did not only kill. It used people. It wore them as sound.
+
+The military began sorting reality into useful lies.
+
+Disregard unauthorized transmission.
+
+Remain calm.
+
+Proceed to assigned evacuation lanes.
+
+Rusk told Daren the truth: evacuation under contamination did not mean rescue. It meant sorting. Clean. Exposed. Useful. Unnecessary.
+
+Daren chose not to enter their lines.
+
+SECTION 8 — THE OLD GRID
+
+Daren and Rusk escaped in a damaged cargo hauler. It had a compromised tire, weak battery, rising motor heat, and just enough life to carry them away from the waterline. They avoided the military checkpoint and took the service-road underpass into the old utility grid.
+
+The hauler died near the water treatment station.
+
+Inside, Daren stabilized Rusk with stripped med supplies: burn foam, stitch gel, compression wrap, a pain blocker patch, and a breach mask. Rusk survived. Not healed. Survived.
+
+They found a maintenance rover, water pouches, masks, utility tools, a power cell, flare sticks, a worker jacket, and a map fragment. Daren calculated the rover’s battery range incorrectly and overcharged it, which cost time and flagged the station to a military drone sweep because of the stolen Class 5 pistol. Realizing the weapon was a beacon, he ditched it behind a filter tank before leaving.
+
+They rode through the flooded utility tunnel toward Worker Block 17.
+
+Along the way they found a dropped civilian bag: children’s clothes, family ID cards, a plastic animal charm, and a weak emergency locator tag. Daren disabled the transmitter before carrying it.
+
+There was no monster in the bag.
+
+That was worse.
+
+SECTION 9 — HOME THAT IS NOT HOME
+
+Daren reached Worker Block 17 through basement maintenance access. His Class 4 card opened the service door.
+
+Above him, residents were panicking. Footsteps, crying, furniture dragging, multilingual arguments, evacuation alerts, and official instructions bled down through concrete.
+
+Rusk, weak in the rover, warned him:
+
+Fast. Flight recorder. Supplies. Then out. No neighbors. No explanations. You open your door, you close it behind you.
+
+Daren was home.
+
+But home had become an objective.
+
+Under his floor was the flight recorder core from the first crash. With it were answers, evidence, and danger. The Directorate would want it. Patient Zero might want it. The infection had already copied Daren’s voice, and the token in his bag still pulsed faintly like a cold heartbeat.
+
+Daren did not know the deeper truth.
+
+He believed he had seen an outbreak, a military cover-up, and a monster.
+
+He did not know that the “infection” was also a prophecy-war older than the federation’s version of history.
+
+He did not know that Patient Zero was not only a patient.
+
+He did not know that the token had chosen, marked, or used him.
+
+He only knew that if he stayed, Cepla would become a graveyard with clean official language carved over it.
+
+Chapter One ends at Worker Block 17 basement access, with Daren about to climb home for the hidden flight recorder.
+
+Chapter Two should begin with:
+Daren leaving Rusk in the basement maintenance access, sneaking toward his apartment under evacuation chaos, deciding what to retrieve, who to avoid, and whether home still belongs to him.

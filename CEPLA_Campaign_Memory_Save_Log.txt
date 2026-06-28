@@ -1,0 +1,403 @@
+CEPLA-00987B: THE LAST CLEAN STAR
+Campaign Memory / Save Log / Continuation Source File
+Plain-State Version — Not Book Style
+
+PURPOSE:
+Use this file to continue the campaign in a new chat or as a source reference. It records strict canon, player actions, world state, inventory, NPCs, hidden lore, and current objective. It is not prose-first; it is for continuity.
+
+CURRENT WORLD
+- World ID: CEPLA-00987B-LASTCLEANSTAR
+- Title: The Last Clean Star
+- Model/Genre: Future Infection + Mythic Fantasy layer; galactic federation / zombie outbreak / myth-tech horror / ancient prophecy-war.
+- Difficulty: Classic, escalating to high consequence.
+- Canon Strict: Yes.
+- Inventory Strict: Yes.
+- NPC Smart: Yes.
+- Tone: cinematic survival horror, military sci-fi, mythic hidden lore.
+- Visual Style: white-gold federation tech, black ancient Origin symbols, dark industrial docks, red emergency lighting, hazmat and military equipment, cosmic infection horror.
+
+PLAYER CHARACTER
+- Name: Daren Voss
+- Age: 36
+- Role: military dock technician / soldier
+- Clearance: Class 4
+- Background: former refugee from 10 years ago, no family, stationed/living near Port Mercy.
+- Personality/state: formerly angry at work; after the crash becomes anxious, aware, scared, focused.
+- Skills: dock repair, cargo systems, clamps, plasma cutter, mech-loader/forklift operation, maintenance diagnostics, basic soldier training, clearance handling.
+- Home: Worker Block 17, Unit 4B, near Port Mercy.
+- Important limitation: Daren does not know hidden narrator-level lore unless discovered in play.
+
+KEY NPCS
+1. Chief Harlan Rusk
+- Daren’s boss.
+- Rough, practical, protective.
+- Knows more than he says but not the full hidden truth.
+- Helped cover for Daren when Class 5 questioned him.
+- Warned Daren: if he hears Rusk’s voice on comms while Rusk is not looking at him, ignore it.
+- Current state: alive, stabilized but weak, seated/left in maintenance rover at Worker Block 17 basement access.
+- Current ability: can speak weakly, give advice, cannot fight well.
+
+2. Class 5 Officer
+- Black visor, high clearance.
+- Attached Daren to temporary containment support after relay photo exposure.
+- Knew voices could mimic help.
+- Told Daren not to answer voices or open hatches.
+- Current state unknown after Lane 7 breach.
+
+3. Hazmat Worker
+- Told Daren his grandfather said Lane 7 was built to keep something human in, not keep sickness out.
+- Current state unknown after breach.
+
+4. Mara Ell
+- Pilot of Juno-3 / crash evidence.
+- Status unknown/presumed dead or missing.
+- Her pilot ID is in Daren’s inventory.
+- Her note: “If we land, they’ll call us refugees. We are bait.”
+
+MAIN VILLAIN / THREAT
+Patient Zero
+- Released from ancient ship inside Lane 7.
+- Human-like figure, floating, thin, unnatural, linked to Origin contamination.
+- Controls or influences infected.
+- Infection can copy voices.
+- Patient Zero heard/recognized through Lane 7 and distant port.
+- Daren has seen Patient Zero and is mentally marked/traumatized by it.
+- Hidden Canon: Patient Zero is not merely an infected patient; connected to an older Origin prophecy-war. Daren does not know this yet.
+
+HIDDEN CANON / WORLD MEMORY
+- Cepla is inhabited by the last pure human civilization.
+- Directorate/Command is not purely helping.
+- Hidden priorities: preserve command structure, preserve pure human genetic continuity, suppress public truth, control evacuation/sorting, protect shield/control assets.
+- Directorate Continuity Protocol briefly revealed priorities:
+  - Civilian truth release remains prohibited.
+  - Asset preservation priority: genetic continuity, command structure, shield control.
+- Lane 7 is an ancient quarantine artery beneath Port Mercy.
+- Lane 7 last opened 300 years ago.
+- Official story: reactor sickness.
+- Unofficial story: whole ships went in and nothing came out.
+- Deeper hidden truth: Lane 7 was built to keep something human in, not simply sickness out.
+- The silver Origin token is a key/recognition device that opened Lane 7.
+- Almost no one present knew the token was a key.
+- Someone who did know wanted whoever carried the token to bring it to Lane 7.
+- The expected “8 days before outbreak” collapsed early after the token opened Lane 7.
+- The outbreak is not merely biological; it is part of an ancient Origin prophecy-war that will progress over time.
+- Daren does not know this deeper prophecy-war truth yet.
+
+TIMELINE OF EVENTS
+
+DAY 1 — THE CRASH
+- Daren worked Bay 12 under Rusk.
+- Repaired a faulty docking clamp with 0.8-second pressure delay.
+- Later saw small ship crash near Port Mercy.
+- Recovered:
+  - black flight recorder core
+  - burnt pilot satchel
+  - emergency med-case
+- Saw markings: Greyline Refugee Fleet and KHARA-7 TRANSIT HOLD.
+- Heard warning from inside craft: “MOVE BACK! IT’S ABOUT TO HAPPEN—PLEASE—FOR YOUR OWN SAFETY!”
+- Something growled/banged inside.
+- Daren escaped, possibly scanned near parked car.
+- At home he cleaned gear and inspected recorder/satchel.
+- Flight recorder audio:
+  - “Cepla control, this is Mercy splinter-craft Juno-3… do not open cargo…”
+  - “Khara-7 was not empty. They were waiting under the ice.”
+  - “Seal failed. It copied his voice.”
+  - “If this reaches Port Mercy, burn the intake lane. Tell them—”
+- Satchel contents:
+  - Mara Ell pilot ID
+  - Port Mercy Intake Lane 4 quarantine map
+  - Silver Origin token with broken circle around three stars
+  - Sealed anti-shock injector
+  - Half-burned note: “If we land, they’ll call us refugees. We are bait.”
+- Daren hid flight recorder core under apartment floor compartment.
+- Official news denied crash: “Minor power instability near Port Mercy. Citizens remain indoors. No public danger confirmed.”
+- Security sweep came to apartment. Daren avoided search by acting normal and using badge. Officers noticed solvent smell but did not enter.
+- Daren prepared a go-bag and slept badly.
+
+DAY 2 MORNING — LANE 4
+- Emergency order: all dock personnel with military clearance report.
+- Rusk messaged Daren to report to Intake Lane 4, bring cutter/clearance, not ask questions on open comms, and if asked where he was last night, he was home.
+- Daren arrived at Lane 4.
+- Changed in locker room.
+- Sidearm locked in Lane 4 staff locker due to new “no sidearms past Lane 4” rule.
+- Damaged Veyr-Minos medical transport VM-44-LAZARET arrived/crashed into Lane 4-B emergency berth.
+- Daren saw Origin symbol scratched into lower hatch from inside.
+- Rusk’s voice came through comms but Rusk had not spoken.
+- Rusk warned Daren to ignore voice mimicry.
+- Daren found thin black fluid, scrape marks, ghost hatch commands, and a black relay pulsing in comms wiring.
+- Relay used Rusk’s voice: “Open it, Voss.”
+- Daren asked who it was. It replied: “Door man. You open doors.”
+- Daren photographed relay as L4B_MAINT_CAPTURE_0716.
+- Directorate Continuity Protocol flashed; Lane 7 reactivation authorized.
+- Daren stabilized clamp line; ship stability improved.
+- Class 5 Officer saw/learned of relay photo. Rusk defended Daren as logging a maintenance hazard.
+- Daren assigned to temporary containment support.
+- Received containment kit:
+  - seal tape
+  - disposable gloves
+  - sample pouch
+  - emergency flare tab
+  - comms isolator clip
+
+DAY 2 MIDDAY — LANE 7
+- Daren and Rusk moved near Lane 7.
+- Daren saw Lane 7 black-metal blast doors and Origin symbols.
+- Token turned cold near Lane 7.
+- Daren repaired Lane 7 transfer power:
+  - replaced burned coupling
+  - rerouted through secondary conduit
+  - sealed heat leaks
+  - avoided black/pulsing materials
+- Lane 7 transfer power rose to 41% stable.
+- Hazmat worker told Daren Lane 7 was built to keep something human in.
+- Daren checked relay photo: still saved but flagged for Class 5 review.
+- Rusk admitted Daren had been flagged by Command after crash/relay.
+- Daren inspected Origin token in hidden corner.
+- Token floated and glowed; Lane 7 symbols responded.
+- Type 3 Class Event triggered: Origin Response Detected.
+- Lane 7 doors began unlocking.
+- Daren grabbed and hid token, but door opening continued.
+- Hidden canon established: token is Lane 7 key; someone wanted key carrier to bring it there.
+- Lane 7 opened.
+
+DAY 2 — OUTBREAK START
+- Ancient forgotten ship revealed inside Lane 7, half-grown into quarantine corridor.
+- Black warp opened from ship.
+- People near warp turned violent immediately.
+- PA announced:
+  - CODE 666 ACTIVE
+  - SELF-CONTAINMENT IN 90 SECONDS
+  - PATIENT ZERO RELEASE CONFIRMED
+- Patient Zero appeared: floating, human-like, terrifying, linked to infected.
+- Daren looked at Patient Zero and felt mentally marked.
+- Daren grabbed fallen Class 5 pulse pistol but badly aggravated ankle.
+- Health dropped from 94 to 86.
+- Daren and Rusk fled via coolant catwalk.
+- Used emergency flare tab to distract infected hazmat worker.
+- Reached Emergency Bulkhead B-7/4.
+- Bulkhead panel required Class 4 card + manual release.
+- System malfunctioned due panic/containment failure:
+  - SELF-CONTAINMENT ERROR
+  - HATCH CONTROL MISROUTED
+  - OPENING ALL DOCK SAFETY DOORS
+- Port Mercy opened multiple dock doors instead of sealing Lane 7.
+- Outbreak no longer contained.
+
+DAY 2 — PORT STRIKE
+- Secret-service/destroyer fighters struck Port Mercy with missiles.
+- Daren and Rusk reached outer lower dock.
+- Blast threw Daren into oily water.
+- Rusk knocked unconscious.
+- Daren dragged Rusk behind reinforced dock barrier before second strike.
+- Health dropped to 72 after blast/dust/rib injury.
+- Daren attempted emergency broadcast:
+  - “Port Mercy is breached! Do not open doors!”
+- Partial success: warning reached some channels.
+- Command overrode warning:
+  - “Disregard unauthorized transmission. Remain calm. Proceed to assigned evacuation lanes.”
+- Infection copied Daren’s voice:
+  - “Open the doors. Survivors need help.”
+- Rusk explained Command evacuation under contamination means sorting: clean, exposed, useful, unnecessary.
+
+DAY 2 — ESCAPE THROUGH OLD UTILITY GRID
+- Daren found:
+  - Maintenance tunnel door
+  - Damaged cargo hauler
+  - Civilian evacuation ramp
+- Chose cargo hauler.
+- Loaded Rusk and started damaged Cargo Hauler 19-C.
+- Hauler condition:
+  - front-left tire compromised
+  - battery weak
+  - motor heat rising
+  - emergency low speed
+- Avoided Checkpoint Alpha-4 and military barricade.
+- Entered service-road underpass.
+- Rusk gave route:
+  - left returns to Lane 5: avoid
+  - middle to water treatment: safest with med lockers
+  - right to city service tunnels if gates open
+- Chose middle.
+- Hauler died near water treatment station.
+
+DAY 2 — WATER TREATMENT STATION
+- Daren treated/stabilized Rusk using:
+  - burn foam
+  - stitch gel
+  - compression wrap
+  - pain blocker patch
+  - breach mask
+- Loot found:
+  - 2 breach masks
+  - burn foam canister partly used
+  - stitch gel tube partly used
+  - 1 pain blocker patch remaining
+  - water purification ampoule
+  - emergency flashlight
+  - sealed nutrient paste
+  - compact trauma scanner
+  - utility tunnel map fragment
+- Later found:
+  - maintenance rover key-chip
+  - 2 sealed water pouches
+  - 1 filter mask
+  - utility tape
+  - small power cell
+  - emergency blanket
+  - rusted pry bar
+  - 3 flare sticks
+  - half-charged radio battery
+  - clean worker jacket
+- Found maintenance rover:
+  - battery initially 38%
+  - vehicle condition 71%
+  - two-seat utility cart
+- Battery puzzle:
+  - route total home + shuttle yard = 7.4 km
+  - healthy use = 4% per km
+  - condition 71% => multiplier 1.29
+  - actual use = 5.16% per km
+  - required = 38.184%
+  - player guessed 42% needed; wrong.
+- Bad event:
+  - overcharged rover to 43%
+  - military drone detected stolen Class 5 pistol ping
+  - station flagged for sweep
+- Daren ditched Class 5 pulse pistol behind filter tank.
+- Scan risk reduced; Daren became unarmed except tools.
+
+DAY 2 — WORKER BLOCK ROUTE
+- Daren and Rusk drove maintenance rover through utility tunnel.
+- Found dropped civilian bag:
+  - children’s clothes
+  - snack tin
+  - plastic animal charm
+  - ID cards for three Worker Block 17 residents
+  - weak emergency locator tag
+- Daren took locator tag then disabled transmitter wire.
+- Comms turned off completely to avoid fake voice copying.
+- Reached Worker Block 17 basement maintenance access.
+- Used Class 4 card; access accepted.
+- Rusk remains in rover, stabilized and weak.
+- Daren about to go upstairs to Unit 4B to retrieve flight recorder core and supplies.
+
+CURRENT LOCATION
+- Worker Block 17, basement maintenance access.
+- Daren is at the service entry below his own residential block.
+- Rusk is in maintenance rover, alive but weak.
+- Upstairs: chaos, crying, evacuation alerts, residents panicking.
+- No immediate infected/soldiers seen in basement.
+- Current objective: sneak up to apartment, recover flight recorder core, collect supplies, return to Rusk, escape toward shuttle yards/city service tunnels.
+
+CURRENT STATE
+- Time: Day 2, about 15:00-ish after water treatment and travel.
+- Health: 72/100
+- Condition: soaked, concussed, ankle injured, bruised ribs, exhausted, emotionally shaken.
+- Hunger: manageable but food low.
+- Thirst: manageable with water pouches.
+- Rusk: stabilized, weak, can advise, cannot fight.
+- Rover:
+  - battery: 34%
+  - condition: 71%
+  - quiet electric motor
+  - limited cargo
+- Comms: off.
+- Weapon: no proper firearm currently carried.
+- Personal sidearm: locked in Lane 4 locker, likely lost/unreachable unless later recovered.
+- Stolen Class 5 pulse pistol: ditched behind filter tank at water treatment station.
+- Flight recorder core: hidden at home under floor compartment.
+
+CURRENT INVENTORY
+
+Equipped / On Body:
+- Heavy dock armor, wet/scorched
+- Tool belt
+- Work gloves
+- Dock ID badge
+- Military clearance card, Class 4
+- Comms earpiece, turned off/compromised
+- Emergency flashlight
+
+Tools / Utility:
+- Plasma cutter, low-charge
+- Seal tape
+- Disposable gloves
+- Sample pouch
+- Utility tunnel map fragment
+- Maintenance rover key-chip
+- Roll utility tape
+- Small power cell
+- Rusted pry bar
+- 3 flare sticks
+- Half-charged radio battery
+- Clean worker jacket
+- Disabled emergency locator tag
+
+Evidence / Mystery:
+- Silver Origin token, hidden, faint pulse
+- Mara Ell pilot ID
+- Half-burned note: “We are bait”
+- Port Mercy Intake Lane 4 map
+- Maintenance reader with relay photo L4B_MAINT_CAPTURE_0716
+- Flight recorder core: NOT carried; hidden at home under floor compartment.
+
+Medical / Survival:
+- Emergency med-case
+- Anti-shock injector
+- 2 breach masks
+- Burn foam canister, partly used
+- Stitch gel tube, partly used
+- 1 pain blocker patch
+- 1 water purification ampoule
+- 1 sealed nutrient paste
+- 2 sealed water pouches
+- 1 filter mask
+- 1 emergency blanket
+- Compact trauma scanner
+
+Used / Lost / Removed:
+- Emergency flare tab: used.
+- Ration bars: 0.
+- Class 5 compact pulse pistol: ditched at water treatment station.
+- Personal sidearm: locked in Lane 4 locker.
+- Cargo Hauler 19-C: disabled near water treatment station.
+
+IMAGE CONTINUITY NOTES
+Use these generated image concepts for future visual consistency:
+1. Crash site: rainy dark sci-fi wreck near Port Mercy.
+2. First-person crash recovery view.
+3. Apartment evidence scene with token/recorder/satchel.
+4. Emergency preparation in apartment.
+5. Intake Lane 4 heightened security checkpoint.
+6. Locker room with sidearm locked away.
+7. Damaged VM-44-LAZARET in Lane 4-B.
+8. Lane 7 maintenance overlook.
+9. Emergency bulkhead/catwalk scene.
+10. Satellite/HUD view of dock strike.
+11. Burning port evacuation with humans/aliens.
+12. First-person strike aftermath.
+13. Tense rover ride through flooded tunnel with Rusk.
+
+NEXT RECOMMENDED GAMEPLAY START
+Player is at Worker Block 17 basement maintenance access.
+
+Suggested next moves:
+- do; sneak up the maintenance stairs to my apartment
+- look; inspect stairwell and listen before going up
+- say; to Rusk: stay hidden, I’ll be back fast
+- do; take plasma cutter in hand before going upstairs
+- do; use clean worker jacket to cover scorched armor
+- inventory;
+
+CHAPTER STRUCTURE
+- Chapter One: Lane 7 Opens
+  Covers crash, evidence, Lane 4, Lane 7, Patient Zero, dock strike, water treatment escape, arrival home.
+- Chapter Two: The Home Run
+  Should begin with Daren retrieving the flight recorder, gathering supplies, deciding what to do with neighbors, avoiding Command, and seeking off-world escape.
+
+DEBUG / USER REQUEST MEMORY
+- User wants two source-style TXT files maintained going forward:
+  1. Book-style chapter/story/lore file, expanded and readable.
+  2. Plain memory/save log file, strict state and event record.
+- User wants future images referenceable by description in the book/story file.
+- User wants the story to become a real storyline with persistent lore, side characters, main villain, ongoing prophecy-war, and structured chapters rather than random events.
